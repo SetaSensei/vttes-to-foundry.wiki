@@ -1,6 +1,7 @@
 ## Base naming convention 
 
 Match the entry's name between the export and the entry in the compendium (ex : "_Dagger_" to "_Dagger_").
+
 Please note that names are case-insensitive (e.g. "_Dagger_" and "_dAgGeR_" will match with any compendium entry with name set to "_dagger_").
 
 
