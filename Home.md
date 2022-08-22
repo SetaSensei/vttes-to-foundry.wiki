@@ -14,4 +14,4 @@ There are some [naming conventions](https://github.com/SetaSensei/vttes-to-found
 
 ## Features
 
-Rollable tokens
+[Rollable Tokens](https://github.com/SetaSensei/vttes-to-foundry/wiki/Rollable-tokens)
